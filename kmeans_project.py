@@ -16,7 +16,7 @@ base_pos = nx.spring_layout(G, seed=42)
 xy = np.array([base_pos[n] for n in G.nodes()])
 
 # 2. Set K (Change this to 3 for Part 2!)
-k_value = 3 
+k_value = 7 
 
 # 3. Run KMeans
 kmeans = KMeans(n_clusters=k_value, random_state=42, n_init=10)
